@@ -34,6 +34,9 @@
     footer .wrap { padding-block: 2rem 2.4rem }
     footer h2, footer a { color: var(--gold) }
     address { margin-top: 1rem; font-style: normal }
+    bdi { overflow-wrap: anywhere }
+    nav { padding-top: 1.1rem; font-size: .96rem }
+    header a { color: var(--gold) }
     @media print {
       body { font-size: 11pt }
       header, footer { background: white; border-color: #aaa }
@@ -54,53 +57,69 @@
     </div>
   </header>
   <main>
-    <p class="intro">Ganich develops Secrets of Magic, an Android reference guide. You can read and search the guide offline without creating an account. When you are online, the app can connect to Yandex for ads and Google Play for reviews.</p>
-
+    <p class="intro">You can search and read Secrets of Magic offline without an account. Ganich does not receive your reading history or search terms. The guide can connect to Yandex for ads and to Google Play for reviews.</p>
     <section>
-      <h2>Reading and search</h2>
-      <p>The app searches the articles on your device. It does not keep a search history or send your search terms to Ganich or the advertising service.</p>
-      <p>The app saves a few details in its private storage on your device:</p>
+      <h2>Who handles your information?</h2>
+      <p>Ganich publishes Secrets of Magic (Тайны Волшебства), the Android guide with package name <bdi>com.ganich.secrets.of.magic</bdi>. Ganich is responsible for the app’s privacy settings, the decision to use advertising services and the messages you send to the developer. Contact <a href="mailto:njk800pb@gmail.com">njk800pb@gmail.com</a> about any of these.</p>
+      <p>This notice describes the edition with <strong>Ad preferences</strong>. Earlier editions without that setting could request ads when you opened the first article. Update the app to use the controls below.</p>
+    </section>
+    <section id="ads">
+      <h2>Your advertising choice</h2>
+      <p>Open the information button at the top right of the home screen and choose <strong>About the guide → Ad preferences</strong>. You can accept or decline at any time. Both choices give you access to all articles.</p>
+      <p>The guide checks the country code of your current mobile network on the device when you have not made a choice. It does not use GPS, request location permission or send the result of this check to Ganich. A network country is an estimate and can differ from your physical location.</p>
       <ul>
-        <li><strong>Recent articles.</strong> The app remembers the five most recently opened articles so you can find them again. New entries replace older ones.</li>
-        <li><strong>Ad timing.</strong> The time of the last full-screen ad helps the app limit how often ads appear.</li>
-        <li><strong>Review prompts.</strong> The app saves a list of up to five distinct article IDs, adding an article after it has been open for 15 seconds. It clears this list when it starts the review flow and keeps a flag or a retry time to avoid repeated prompts.</li>
+        <li><strong>In the European Economic Area, the United Kingdom and Switzerland, or if the network country is unknown,</strong> the guide asks before it starts requesting ads. It waits for you to accept. You may also see the question if you travel or lose mobile coverage.</li>
+        <li><strong>In other detected countries,</strong> the guide uses Yandex’s default ad settings unless you choose otherwise. You can decline from the home screen before opening any articles. The default does not record an affirmative choice.</li>
+        <li><strong>If you accept,</strong> the guide tells Yandex that you agree to the use of data for personalized advertising and measurement. The ad service can start loading ads when you open an article. A full-screen ad may appear as you move to another article.</li>
+        <li><strong>If you decline or withdraw,</strong> the guide stops requesting ads, cancels pending ad loads and discards any waiting ad. It sends the negative setting to the SDK. Withdrawal does not undo earlier processing or erase data already received by third parties.</li>
       </ul>
-      <p>Ganich does not receive your reading list. Depending on your settings, Android may include these preferences in a device backup or restore them when you change phones.</p>
+      <p>The app remembers your explicit choice across launches and changes of country until you change it or clear app storage. It excludes this choice from standard Android backups. After reinstalling or clearing storage, check your preferences again.</p>
     </section>
-
     <section>
-      <h2>Advertising and measurement</h2>
-      <p>When you open your first article, the app starts the Yandex Mobile Ads SDK. It can request ads before one appears. When you move to another article, you may see a full-screen ad.</p>
-      <p>The SDK sends data to Yandex and may share it with advertising partners to deliver, target and measure ads. This can include your Android advertising ID or other device identifiers when available, your IP address, device and app information, and ad events such as impressions and clicks. The app does not request Android location permissions.</p>
-      <p>The SDK includes <a href="https://yandex.com/support/appmetrica-io/en/common/ads-sdk-integration">AppMetrica</a> components. If ad analytics is enabled in Yandex, AppMetrica may also process installation sources, session information, device details and ad interactions to measure how the app and its ads perform.</p>
-      <p>You can manage or delete your advertising ID in Android’s privacy settings where supported. You may still see ads. See the <a href="https://yandex.com/legal/confidential/en/">Yandex Privacy Policy</a> and <a href="https://ads.yandex.com/helpcenter/en/dev/android/app-privacy-android">Yandex Mobile Ads data disclosures</a>.</p>
+      <h2>What Yandex receives</h2>
+      <p>When advertising is active, Yandex Mobile Ads can receive your advertising ID or other available device identifiers, IP address, device and app details, and events such as ad impressions and clicks. Yandex and its advertising partners use these data to select and deliver ads, personalize them where permitted and measure results. The SDK uses HTTPS/TLS to protect user data in transit.</p>
+      <p>The SDK includes AppMetrica components. If ad analytics is enabled for this app in Yandex, they may also process installation sources, sessions, device details and ad interactions. Ganich does not send article names or search queries to Yandex for targeting.</p>
+      <p>You can also reset or delete your advertising ID in Android’s privacy settings on supported devices. This alone may not stop ads. To stop ad requests in this app, choose <strong>Decline</strong> in Ad preferences.</p>
+      <p>See <a href="https://ads.yandex.com/helpcenter/en/dev/android/app-privacy-android">Yandex Mobile Ads data disclosures</a> and the <a href="https://yandex.com/legal/confidential/en/">Yandex Privacy Policy</a> for information about Yandex’s own processing, recipients, retention and privacy controls.</p>
     </section>
-
     <section>
-      <h2>Ratings and reviews</h2>
-      <p>Google Play may invite you to rate the app. You can dismiss the prompt. If you submit a rating or review, Google processes it through your Google Play account. Public reviews may show your profile name and picture. You can edit or delete your review in Google Play.</p>
-      <p>The review prompt does not tell the app what rating you gave or whether you submitted a review. See the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</p>
+      <h2>Reading and storage on your device</h2>
+      <p>Search runs on your device. The guide does not save a list of search queries. Android restricts access to the app’s private storage. The guide remembers the following information locally.</p>
+      <ul>
+        <li>The last five articles you opened, so you can return to them. New entries replace old ones.</li>
+        <li>Your advertising choice, if made, and the time of the last full-screen ad to limit interruptions.</li>
+        <li>Up to five different article identifiers after you spend at least 15 seconds on each article. The guide uses this count to decide when to request a review. When the review flow starts, it clears this list and records that a prompt was requested. A retry time can also be saved.</li>
+      </ul>
+      <p>These details remain until they are replaced, cleared or the app is uninstalled. To remove them, use <strong>Android Settings → Apps → Secrets of Magic → Storage → Clear storage</strong>. Names vary by device. Android may back up and restore reading and timing preferences separately, depending on your settings.</p>
     </section>
-
     <section>
-      <h2>Email and external links</h2>
-      <p>“Suggest an article” opens your email app. Ganich receives your email address, sender name, message and any attachments only if you send the email. Ganich uses them to consider your suggestion or respond to your request. Your email provider and Gmail, which handles the developer’s inbox, process the correspondence.</p>
-      <p>Links to HarryPotter.com, Fandom and Boosty open outside the guide. These services receive connection information such as your IP address and handle any information you enter under their own privacy policies. Boosty and its payment providers handle contributions. The guide does not collect payment card details.</p>
+      <h2>Google Play, email and external sites</h2>
+      <p>Google Play may invite you to leave a rating or review. You can dismiss the prompt. Google encrypts submitted reviews in transit and may display your review, profile name and picture publicly. You can edit or delete the review in Google Play. The guide does not learn from the prompt whether you submitted a review or how you rated it. See the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</p>
+      <p>“Suggest an article” opens your email app. If you send a message, Ganich receives your email address, sender name, message and any attachments. Ganich uses them to handle the request and keeps correspondence only as long as needed for a reply, follow-up or a legal obligation. Your mail provider and Gmail process the correspondence.</p>
+      <p>Links to source websites, including HarryPotter.com and Fandom, and the optional Boosty support page open outside the guide. Their operators may receive your IP address and information you submit. Boosty and its payment providers handle contributions. The guide does not collect card details.</p>
+      <p>GitHub Pages hosts this notice and the <a href="terms-of-use.html">Terms of Use</a>. GitHub logs visitor IP addresses for security. These pages use no advertising scripts or tracking pixels. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
     </section>
-
     <section>
-      <h2>Security, retention and deletion</h2>
-      <p>Android restricts access to the app’s private storage. Yandex Mobile Ads uses HTTPS/TLS to encrypt data in transit. Google encrypts the ratings and reviews you submit through the in-app prompt.</p>
-      <p>Local preferences remain until the app replaces or clears them, you clear the app’s storage in Android settings, or you uninstall the app. To remove local data, open <strong>Settings → Apps → Secrets of Magic → Storage → Clear storage</strong>. The labels may vary by device. Device backups are managed separately in your Android backup settings.</p>
-      <p>Ganich keeps correspondence for as long as needed to handle your message and any follow-up, or longer if required by law. Clearing the app’s storage does not delete email or records held by external services. Those services apply their own retention and deletion policies.</p>
+      <h2>Legal bases and international processing</h2>
+      <p>Where the EU or UK GDPR applies, Ganich relies on your consent for personalized ads and ad measurement. You can withdraw it at any time. Ganich relies on legitimate interests in providing the guide, remembering your settings, limiting repeated prompts and responding to messages, and on legal obligations where records are required. You do not have to provide contact information to read articles. The guide does not make automated decisions with legal or similarly significant effects about you.</p>
+      <p>Ganich and the services described above may process information outside your country, including in Russia and the United States. Privacy protections may differ. Russia does not have an EU adequacy decision. Yandex describes its use of European Commission standard contractual clauses for transfers to Russia in section 7 of its privacy policy. You may request a copy from Yandex. Contact Ganich for details of safeguards applicable to your information.</p>
+    </section>
+    <section id="rights">
+      <h2>Your privacy rights</h2>
+      <p>Depending on where you live, you may request access, a copy, correction, erasure, restriction or portability of your data. You may object to processing based on legitimate interests, withdraw consent without affecting prior lawful processing, and complain to your local data protection authority. In the UK you can contact the <a href="https://ico.org.uk/make-a-complaint/">Information Commissioner’s Office</a>.</p>
+      <p>Some US state laws treat disclosure of device identifiers for targeted advertising as sharing or a sale. To opt out of future ad requests in this guide, open <strong>About the guide → Ad preferences → Decline</strong>. You can also contact Ganich to exercise applicable rights, appeal a decision or ask which provider holds your information. You can exercise these rights without losing access to the guide.</p>
+      <p>Clearing app storage does not remove email or records held by other services. Their own retention policies apply. Ganich may need limited information to verify a request or help you contact the relevant provider.</p>
+    </section>
+    <section>
+      <h2>Age and updates</h2>
+      <p>The guide is intended for adults aged 18 and over. If you believe a child has provided personal information, please contact Ganich. Changes to this notice will appear here with a revised date.</p>
     </section>
   </main>
-
   <footer>
     <div class="wrap">
-      <h2>Privacy questions and requests</h2>
-      <p>To ask about your data or request access, correction or deletion, email Ganich. Please include only the details needed to identify your request. For data held by a service provider, Ganich can help direct your request to that provider.</p>
-      <address>Ganich · <a href="mailto:njk800pb@gmail.com">njk800pb@gmail.com</a></address>
+      <h2>Contact Ganich</h2>
+      <address><a href="mailto:njk800pb@gmail.com">njk800pb@gmail.com</a></address>
+      <nav aria-label="Related document"><a href="terms-of-use.html">Terms of Use</a></nav>
     </div>
   </footer>
 </body>
